@@ -18,5 +18,5 @@
    ```
 4. Set the problem, get the solution and execute the plan:
    ```
-   roslaunch ros2_planning_system_examples control_bumble_example.launch 
+   roslaunch ros2_planning_system_examples control_bumble_honey_example.launch 
    ```
