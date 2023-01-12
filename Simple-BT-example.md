@@ -15,8 +15,9 @@ This example uses a PDDL domain that describes a world in which a robot (r2d2) i
    rosrun ros2_planning_system_examples simple_bt_example_controller_node
    ```
 
-3. You should see in the second terminal the generated plan in text. In the first terminal you should see how the simulated actions take place. Once the task is performed, you'll see **"Plan successfully finished"** in the second terminal.
+3. You should see in the second terminal the generated plan in text. In the first terminal you should see how the simulated actions take place: ![](https://github.com/traclabs/ros2_planning_system_examples/blob/master/images/simple_bt_example_img_1.png)
+
+ Once the task is fully performed, you'll see **"Plan successfully finished"** in the second terminal.
 
 You can try modifying the simple_bt_example_controller_node to change the task. For instance, you can make the goal to be to assemble only a single car, rather than 3.
 
-![](https://github.com/traclabs/ros2_planning_system_examples/blob/master/images/simple_bt_example_img_1.png)
