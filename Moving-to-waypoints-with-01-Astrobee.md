@@ -17,3 +17,5 @@
    ```
    roslaunch ros2_planning_system_examples control_bumble_example.launch
    ```
+
+[[https://github.com/traclabs/ros2_planning_system_examples/blob/master/images/bumble_example_img_1.png]]
