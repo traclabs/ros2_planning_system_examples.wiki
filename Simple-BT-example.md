@@ -1,5 +1,8 @@
+### Description:
+
 This example uses a PDDL domain that describes a world in which a robot (r2d2) is able to assemble a car by means of using a number of actions, such as Move, OpenGripper, Transport and Recharge. The goal of this example is to assemble 3 cars.
 
+### Steps:
 
 1. Launch all the nodes for task planning and the simulated actions:
    ```
