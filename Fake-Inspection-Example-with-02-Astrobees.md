@@ -12,7 +12,7 @@
    roslaunch ros2_planning_system_examples control_bumble_honey_example.launch 
    ```
 
-   Your terminal should show you the progress of the task, like so: ![](https://github.com/traclabs/ros2_planning_system_examples/blob/master/images/fake_bumble_example_img_1.png)
+   Your terminal should show you the progress of the task, like so: ![](https://github.com/traclabs/ros2_planning_system_examples/blob/master/images/fake_bumble_honey_example_img_1.png)
 
    
 
