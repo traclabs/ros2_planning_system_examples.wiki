@@ -14,5 +14,5 @@
 
    Your terminal should show you the progress of the task, like so: ![](https://github.com/traclabs/ros2_planning_system_examples/blob/master/images/fake_bumble_honey_example_img_1.png)
 
-   
+   **Note how the plan has both robots moving in parallel** (second terminal). If you take a look at the first terminal you'll also notice that the robots are executing their tasks simultaneously. 
 
