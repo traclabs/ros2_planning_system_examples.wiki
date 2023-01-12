@@ -1,6 +1,6 @@
 ### Description:
 
-This example uses a PDDL domain that describes a world in which a robot (r2d2) is able to assemble a car by means of using a number of actions, such as Move, OpenGripper, Transport and Recharge. The goal of this example is to assemble 3 cars.
+This example uses a PDDL domain that describes a world in which a robot (r2d2) is able to assemble a car by means of using a number of actions, such as Move, OpenGripper, Transport and Recharge. The **goal of this example is to assemble 3 cars**.
 
 ### Steps:
 
@@ -9,7 +9,7 @@ This example uses a PDDL domain that describes a world in which a robot (r2d2) i
    roslaunch ros2_planning_system_examples simple_bt_example.launch
    ```
 
-2. Launch a helper controller node, which loads a problem using the ProblemClient, and then requests a plan (with its subsequent execution, if successful):
+2. Launch a helper **controller node**, which loads a problem using the ProblemClient, and then requests a plan (with its subsequent execution, if successful):
 
    ```
    rosrun ros2_planning_system_examples simple_bt_example_controller_node
@@ -19,5 +19,5 @@ This example uses a PDDL domain that describes a world in which a robot (r2d2) i
 
  Once the task is fully performed, you'll see **"Plan successfully finished"** in the second terminal.
 
-You can try modifying the simple_bt_example_controller_node to change the task. For instance, you can make the goal to be to assemble only a single car, rather than 3.
+You can try modifying the **simple_bt_example_controller_node** to change the task. For instance, you can make the goal to be to assemble only a single car, rather than 3.
 
