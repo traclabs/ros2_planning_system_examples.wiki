@@ -5,7 +5,7 @@
    ```
    roslaunch astrobee sim.launch ns:=bumble dds:=false robot:=sim_pub
    ```
-2. Start Rviz to visualize the robots:
+2. Start Rviz, and run the task planning stuff plus run the action nodes:
    ```
    roslaunch ros2_planning_system_examples bumble_example.launch
    ```
