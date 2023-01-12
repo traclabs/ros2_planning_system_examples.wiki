@@ -7,9 +7,13 @@
    ```
 2. Start Rviz to visualize the robots:
    ```
-   roslaunch ros2_planning_system_examples bumble_viz.launch
+   roslaunch ros2_planning_system_examples bumble_example.launch
    ```
 3. Undock Bumble:
    ```
    rosrun executive teleop_tool -ns "bumble" -undock  
+   ```
+4. Set the problem, get the solution and execute the plan:
+   ```
+   roslaunch ros2_planning_system_examples control_bumble_example.launch
    ```
