@@ -17,5 +17,6 @@
    ```
    roslaunch ros2_planning_system_examples control_bumble_example.launch
    ```
+You should see Bumble moving across the 6 waypoints, one after another, according to the plan shown in the last terminal.
 
 [[https://github.com/traclabs/ros2_planning_system_examples/blob/master/images/bumble_example_img_1.png]]
