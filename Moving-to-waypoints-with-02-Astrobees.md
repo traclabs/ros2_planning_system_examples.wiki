@@ -8,11 +8,15 @@
    ```
    roslaunch astrobee spawn.launch ns:=bumble dds:=false robot:=sim_pub pose:="11 -7 4.5 0 0 0 1"
    ```
-3. Start Rviz to visualize the robots:
+3. Start Rviz, and run the task planning nodees plus the actions that can be invoked:
    ```
-   roslaunch ros2_planning_system_examples bumble_honey_viz.launch
+   roslaunch ros2_planning_system_examples bumble_honey_example.launch
    ```
 3. Undock Honey (Bumble should be drifting so there is no need to undock it):
    ```
    rosrun executive teleop_tool -ns "honey" -undock  
+   ```
+4. Set the problem, get the solution and execute the plan:
+   ```
+   roslaunch ros2_planning_system_examples control_bumble_example.launch 
    ```
