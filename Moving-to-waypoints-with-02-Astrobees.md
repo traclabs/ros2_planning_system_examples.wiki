@@ -20,6 +20,6 @@
    ```
    roslaunch ros2_planning_system_examples control_bumble_honey_example.launch 
    ```
-You should see both Astrobees moving in parallel, going through 3 waypoints each. 
+You should see both Astrobees moving in parallel, going through 3 waypoints each, according to the plan printed in the last terminal.
 
 [[https://github.com/traclabs/ros2_planning_system_examples/blob/master/images/bumble_honey_example_img_1.png]]
