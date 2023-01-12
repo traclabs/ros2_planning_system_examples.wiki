@@ -1,9 +1,9 @@
 
 ### Steps
 
-1. Launch a single Astrobee, Honey:
+1. Launch a single Astrobee, Bumble:
    ```
-   roslaunch astrobee sim.launch ns:=honey dds:=false robot:=sim_pub
+   roslaunch astrobee sim.launch ns:=bumble dds:=false robot:=sim_pub
    ```
 2. Start Rviz to visualize the robots:
    ```
@@ -11,5 +11,5 @@
    ```
 3. Undock Bumble:
    ```
-   rosrun executive teleop_tool -ns "honey" -undock  
+   rosrun executive teleop_tool -ns "bumble" -undock  
    ```
