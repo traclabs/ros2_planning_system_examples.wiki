@@ -19,4 +19,4 @@ This example uses a PDDL domain that describes a world in which a robot (r2d2) i
 
 You can try modifying the simple_bt_example_controller_node to change the task. For instance, you can make the goal to be to assemble only a single car, rather than 3.
 
-[[/images/simple_bt_example_img_1.png|"Terminals"]]
+[[images/simple_bt_example_img_1.png]]
